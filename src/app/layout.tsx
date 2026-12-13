@@ -4,6 +4,15 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rejastudio.com"),
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Reja Studio",
+    images: [{ url: "/hero_nba_reel.jpg", alt: "Reja Studio sports video editing" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/hero_nba_reel.jpg"] },
   title: "Md Rejawanul | Freelance Video Editor & Content Strategist — Reja Studio",
   description: "Independent sports and high-retention video editor. Specializing in NBA, NFL, UFC, and Soccer YouTube long-forms, and viral TikTok / Instagram reels for content creators and athletes.",
   keywords: [

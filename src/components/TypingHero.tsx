@@ -54,7 +54,7 @@ export default function TypingHero() {
             {/* Headline with 1 clean static line + dedicated typing line (Zero Layout Shift) */}
             <h1 className="hero-headline">
               <span className="hero-headline-static">
-                Engineering Videos Engineered For
+                Videos Engineered For
               </span>
               <span className="hero-typing-line">
                 <span className="hero-typing-word">
