@@ -14,6 +14,13 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Keep the Vercel preview domain from competing with the real one in search.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "rejastudio.vercel.app" }],
+        destination: "https://rejastudio.com/:path*",
+        permanent: true,
+      },
       { source: "/portfolio", destination: "/#portfolio", permanent: false },
       { source: "/about", destination: "/#about", permanent: false },
       { source: "/contact", destination: "/#contact", permanent: false },
