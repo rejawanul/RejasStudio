@@ -19,8 +19,6 @@ const nextConfig: NextConfig = {
       { source: "/contact", destination: "/#contact", permanent: false },
       { source: "/services", destination: "/#workflow", permanent: false },
       { source: "/agencies", destination: "/#experience", permanent: false },
-      { source: "/content-creators", destination: "/#experience", permanent: false },
-      { source: "/athlete-player-recruitment", destination: "/#experience", permanent: false },
     ];
   },
 };

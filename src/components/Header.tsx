@@ -37,27 +37,27 @@ export default function Header() {
 
             <ul className="nav-menu">
               <li>
-                <a href="#about" className="nav-link">About</a>
+                <a href="/#about" className="nav-link">About</a>
               </li>
               <li>
-                <a href="#experience" className="nav-link">Experience</a>
+                <a href="/#experience" className="nav-link">Experience</a>
               </li>
               <li>
-                <a href="#portfolio" className="nav-link">Portfolio</a>
+                <a href="/#portfolio" className="nav-link">Portfolio</a>
               </li>
               <li>
-                <a href="#workflow" className="nav-link">Procedure</a>
+                <a href="/#workflow" className="nav-link">Procedure</a>
               </li>
               <li>
-                <a href="#pricing" className="nav-link">Pricing</a>
+                <a href="/#pricing" className="nav-link">Pricing</a>
               </li>
               <li>
-                <a href="#contact" className="nav-link">Contact</a>
+                <a href="/#contact" className="nav-link">Contact</a>
               </li>
             </ul>
 
             <div className="nav-actions">
-              <a href="#contact" className="btn btn-red" style={{ height: "44px", padding: "0 24px", fontSize: "14px" }}>
+              <a href="/#contact" className="btn btn-red" style={{ height: "44px", padding: "0 24px", fontSize: "14px" }}>
                 Work With Me
               </a>
               <button
@@ -76,13 +76,13 @@ export default function Header() {
 
       {/* Mobile Drawer */}
       <div className={`mobile-menu-overlay ${menuOpen ? "open" : ""}`}>
-        <a href="#about" className="mobile-link" onClick={closeMenu}>About</a>
-        <a href="#experience" className="mobile-link" onClick={closeMenu}>Experience</a>
-        <a href="#portfolio" className="mobile-link" onClick={closeMenu}>Portfolio</a>
-        <a href="#workflow" className="mobile-link" onClick={closeMenu}>Procedure</a>
-        <a href="#pricing" className="mobile-link" onClick={closeMenu}>Pricing</a>
-        <a href="#contact" className="mobile-link" onClick={closeMenu}>Contact</a>
-        <a href="#contact" className="btn btn-red" onClick={closeMenu} style={{ marginTop: "16px" }}>
+        <a href="/#about" className="mobile-link" onClick={closeMenu}>About</a>
+        <a href="/#experience" className="mobile-link" onClick={closeMenu}>Experience</a>
+        <a href="/#portfolio" className="mobile-link" onClick={closeMenu}>Portfolio</a>
+        <a href="/#workflow" className="mobile-link" onClick={closeMenu}>Procedure</a>
+        <a href="/#pricing" className="mobile-link" onClick={closeMenu}>Pricing</a>
+        <a href="/#contact" className="mobile-link" onClick={closeMenu}>Contact</a>
+        <a href="/#contact" className="btn btn-red" onClick={closeMenu} style={{ marginTop: "16px" }}>
           Get In Touch →
         </a>
       </div>

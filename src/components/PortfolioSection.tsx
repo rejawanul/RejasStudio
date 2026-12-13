@@ -70,6 +70,8 @@ export default function PortfolioSection() {
                 <img
                   src={project.thumbnail}
                   alt={project.title}
+                  width={1280}
+                  height={720}
                   loading="lazy"
                   onError={(e) => {
                     (e.currentTarget as HTMLImageElement).src = `https://img.youtube.com/vi/${project.youtubeId}/hqdefault.jpg`;

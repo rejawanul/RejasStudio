@@ -7,12 +7,14 @@ export default function Footer() {
         <div className="footer-top">
           <Link href="/" className="footer-logo">REJA&apos;<span>STUDIO</span></Link>
           <div className="footer-nav">
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#workflow">Procedure</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#contact">Contact</a>
+            <a href="/#about">About</a>
+            <a href="/#experience">Experience</a>
+            <a href="/#portfolio">Portfolio</a>
+            <a href="/#workflow">Procedure</a>
+            <a href="/#pricing">Pricing</a>
+            <a href="/#contact">Contact</a>
+            <Link href="/athlete-player-recruitment">Recruitment Videos</Link>
+            <Link href="/content-creators">YouTube Editing</Link>
           </div>
         </div>
         <div className="footer-bottom">

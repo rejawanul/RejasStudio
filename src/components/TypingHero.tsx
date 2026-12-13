@@ -54,8 +54,8 @@ export default function TypingHero() {
             {/* Headline with 1 clean static line + dedicated typing line (Zero Layout Shift) */}
             <h1 className="hero-headline">
               <span className="hero-headline-static">
-                Videos Engineered For
-              </span>
+                Sports Video Editor For
+              </span>{" "}
               <span className="hero-typing-line">
                 <span className="hero-typing-word">
                   {words[wordIndex].substring(0, subIndex)}
@@ -138,7 +138,10 @@ export default function TypingHero() {
                     <img
                       src="/hero_nba_reel.jpg"
                       alt="NBA Viral Short Reel #1 · Clutch Moments"
+                      width={1080}
+                      height={1350}
                       loading="eager"
+                      fetchPriority="high"
                     />
                     <div className="hero-play-overlay">
                       <div className="hero-play-btn" aria-label="Play NBA Reel 1">

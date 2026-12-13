@@ -143,8 +143,8 @@ export default function ExperienceSection() {
             </p>
           </div>
           <div className="recruitment-spotlight-action">
-            <a href="#workflow" className="btn btn-outline-red" style={{ height: "46px", fontSize: "14px" }}>
-              Explore Recruitment Workflow ↓
+            <a href="/athlete-player-recruitment" className="btn btn-outline-red" style={{ height: "46px", fontSize: "14px" }}>
+              Athlete Recruitment Video Editing →
             </a>
           </div>
         </div>
