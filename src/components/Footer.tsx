@@ -13,7 +13,7 @@ export default function Footer() {
             <a href="/#workflow">Procedure</a>
             <a href="/#pricing">Pricing</a>
             <a href="/#contact">Contact</a>
-            <Link href="/athlete-player-recruitment">Recruitment Videos</Link>
+            <Link href="/athlete-player-recruitment">Recruiting Videos</Link>
             <Link href="/content-creators">YouTube Editing</Link>
           </div>
         </div>

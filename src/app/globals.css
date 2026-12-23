@@ -2010,6 +2010,9 @@ vercel-live-feedback,
 .service-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 28px; }
 .service-subtitle { font-size: 28px; margin: 48px 0 20px; }
 .service-list { padding-left: 22px; line-height: 1.9; }
+.service-text { max-width: 760px; line-height: 1.8; margin-bottom: 14px; }
+.service-faq { margin-bottom: 22px; }
+.service-faq h3 { font-size: 19px; margin-bottom: 6px; }
 .service-page a.video-card { display: block; color: inherit; text-decoration: none; }
 
 /* Contact column must not push past narrow screens */

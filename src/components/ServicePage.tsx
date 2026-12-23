@@ -9,6 +9,8 @@ interface Props {
   features: string[];
   steps: Step[];
   projectIds: string[];
+  sections?: { heading: string; paragraphs: string[] }[];
+  faqs?: { question: string; answer: string }[];
 }
 
 export function serviceMetadata(path: string, title: string, description: string): Metadata {
@@ -22,7 +24,7 @@ export function serviceMetadata(path: string, title: string, description: string
   };
 }
 
-export default function ServicePage({ heading, intro, features, steps, projectIds }: Props) {
+export default function ServicePage({ heading, intro, features, steps, projectIds, sections = [], faqs = [] }: Props) {
   const projects = portfolioProjects.filter((p) => projectIds.includes(p.id));
 
   return (
@@ -67,6 +69,30 @@ export default function ServicePage({ heading, intro, features, steps, projectId
             </li>
           ))}
         </ol>
+
+        {sections.map((s) => (
+          <section key={s.heading}>
+            <h2 className="service-subtitle">{s.heading}</h2>
+            {s.paragraphs.map((p) => (
+              <p key={p} className="service-text">{p}</p>
+            ))}
+          </section>
+        ))}
+
+        {faqs.length > 0 && (
+          <section>
+            <h2 className="service-subtitle">Common questions</h2>
+            {faqs.map((f) => (
+              <div key={f.question} className="service-faq">
+                <h3>{f.question}</h3>
+                <p className="service-text">{f.answer}</p>
+              </div>
+            ))}
+            <p className="service-actions">
+              <Link href="/#contact" className="btn btn-red">Contact Me →</Link>
+            </p>
+          </section>
+        )}
       </div>
     </main>
   );

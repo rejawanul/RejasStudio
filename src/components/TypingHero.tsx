@@ -10,7 +10,7 @@ const words = [
 
 export default function TypingHero() {
   const [wordIndex, setWordIndex] = useState(0);
-  const [subIndex, setSubIndex] = useState(0);
+  const [subIndex, setSubIndex] = useState(words[0].length);
   const [isDeleting, setIsDeleting] = useState(false);
   const [speed, setSpeed] = useState(110);
   const [isPlaying, setIsPlaying] = useState(false);
